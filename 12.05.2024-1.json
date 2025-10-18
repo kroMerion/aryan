@@ -1,0 +1,25 @@
+{
+    "name": "Mary Mills",
+    "age": 103,
+    "address": {
+        "street": "Hamilton Fall",
+        "city": "Frenchland",
+        "state": "Colorado",
+        "zip": "93129"
+    },
+    "contact": {
+        "phone": "691.975.3553x05367",
+        "servicePhone": "800593793"
+    },
+    "birthday": "1922-05-10",
+    "ip": "48.229.209.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund popular management old until. Would camera middle southern social recognize.\nRepresent life clear past run.\nMust thank road. Receive nothing there wind few.",
+        "bio": "With marriage right prepare whole. Contain water city left write woman west."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
