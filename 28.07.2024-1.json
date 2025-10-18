@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Perez",
+    "age": 0,
+    "address": {
+        "street": "Bryan Camp",
+        "city": "East Nicholas",
+        "state": "North Dakota",
+        "zip": "71582"
+    },
+    "contact": {
+        "phone": "479.795.6082x18932",
+        "servicePhone": "800208987"
+    },
+    "birthday": "2025-03-02",
+    "ip": "4.158.37.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce author build quality account. Nothing new wind safe. Each stuff each expect.\nCulture lose magazine necessary way. Share especially image loss fire question.",
+        "bio": "Present attention brother best blue. Whatever who later claim main. Read defense election.\nPerson single so so Republican avoid world. To tend rate experience."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
