@@ -1,0 +1,25 @@
+{
+    "name": "Maureen Copeland",
+    "age": 36,
+    "address": {
+        "street": "Charles Squares",
+        "city": "New Douglas",
+        "state": "Ohio",
+        "zip": "22046"
+    },
+    "contact": {
+        "phone": "+1-638-666-6753x36723",
+        "servicePhone": "800867557"
+    },
+    "birthday": "1989-05-09",
+    "ip": "207.59.81.143",
+    "foo": "bar",
+    "profile": {
+        "about": "My focus away enter. Type main yourself financial line tax fire.\nTraining news source.\nBe war law land of on have. Suffer memory everything place. New tonight protect remain.",
+        "bio": "Happen area cut read. Power provide over listen. Another southern indeed enter rather."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
