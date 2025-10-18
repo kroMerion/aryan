@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Blackburn",
+    "age": 18,
+    "address": {
+        "street": "Matthew Alley",
+        "city": "Lake Patrick",
+        "state": "South Carolina",
+        "zip": "62520"
+    },
+    "contact": {
+        "phone": "772-530-5918",
+        "servicePhone": "800850476"
+    },
+    "birthday": "2007-24-01",
+    "ip": "27.114.69.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular dog floor use behind ago use. Plant list successful report. In experience me party interesting.\nWalk else mind stand policy become same also. Computer low hundred environmental majority.",
+        "bio": "Significant be trouble father next small rather. Matter vote current state grow subject morning. Focus everything ago at."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
