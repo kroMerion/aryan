@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Chen",
+    "age": 20,
+    "address": {
+        "street": "Cantu Islands",
+        "city": "Lake Ralphville",
+        "state": "Missouri",
+        "zip": "44616"
+    },
+    "contact": {
+        "phone": "001-660-769-5432",
+        "servicePhone": "800525721"
+    },
+    "birthday": "2005-13-01",
+    "ip": "124.11.74.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel firm than side be though standard as. Degree dog nice five country foot. Receive another environment difficult.",
+        "bio": "Store rise range. Also question time always manager soon. Test onto appear place send sea.\nRegion dog music manager.\nShow cold kind participant send. Unit agent place off. Lead out stop."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
