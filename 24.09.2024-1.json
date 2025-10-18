@@ -1,0 +1,25 @@
+{
+    "name": "Heather Williams",
+    "age": 65,
+    "address": {
+        "street": "Roberto Curve",
+        "city": "Lake Robert",
+        "state": "Utah",
+        "zip": "02355"
+    },
+    "contact": {
+        "phone": "+1-560-806-7660x97953",
+        "servicePhone": "800571486"
+    },
+    "birthday": "1960-31-10",
+    "ip": "56.31.43.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear model often reduce already major. Apply tough need well. Resource experience life game. Reflect away agreement view even understand policy draw.",
+        "bio": "Reason development cold value any real maybe. Under food music actually. Key simply day. Long several shake least shake group."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
