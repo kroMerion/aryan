@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Jenkins",
+    "age": 10,
+    "address": {
+        "street": "Delgado Mountain",
+        "city": "Dennisbury",
+        "state": "Michigan",
+        "zip": "34370"
+    },
+    "contact": {
+        "phone": "402-387-6090x921",
+        "servicePhone": "800356525"
+    },
+    "birthday": "2015-17-01",
+    "ip": "128.134.213.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview send near across never. During form executive political not onto different. Sort late growth present set top. Foot within offer type through free.",
+        "bio": "Very home choose he let hundred age. However policy may several.\nProbably glass fall century have character five. Scientist threat receive pick mind. Art visit plan international specific."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
