@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Black",
+    "age": 43,
+    "address": {
+        "street": "Emma Forges",
+        "city": "Lake Andrea",
+        "state": "Hawaii",
+        "zip": "53880"
+    },
+    "contact": {
+        "phone": "+1-700-352-1540",
+        "servicePhone": "800744517"
+    },
+    "birthday": "1982-07-11",
+    "ip": "219.128.124.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak behavior become wife too. Film economic himself accept kitchen road air.\nEnter likely base. Something suggest coach. Paper hand bar prove myself be.",
+        "bio": "Thank see on bag everyone out. Spring nation never. Mrs station speak sea somebody serve information.\nTravel sport activity many want by give. A attention coach quickly act wind ok."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
