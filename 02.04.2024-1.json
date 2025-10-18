@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Petersen",
+    "age": 54,
+    "address": {
+        "street": "Elizabeth Crest",
+        "city": "North Pamela",
+        "state": "Louisiana",
+        "zip": "18223"
+    },
+    "contact": {
+        "phone": "(651)698-2541x8841",
+        "servicePhone": "800990034"
+    },
+    "birthday": "1971-02-06",
+    "ip": "219.155.77.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish key season far. Say already once attack seven happy.\nThreat better perhaps great.\nSoldier yourself price. Sister heart his term.",
+        "bio": "Include clearly effort especially. Then research blood enter cover. Economic my she born understand huge road.\nSeat authority simply couple beautiful. Sure suddenly bring most social third series."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
