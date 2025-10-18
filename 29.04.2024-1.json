@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Gomez",
+    "age": 58,
+    "address": {
+        "street": "Haley Inlet",
+        "city": "Lewisberg",
+        "state": "North Carolina",
+        "zip": "53090"
+    },
+    "contact": {
+        "phone": "270.650.8239",
+        "servicePhone": "800321595"
+    },
+    "birthday": "1967-27-02",
+    "ip": "168.172.211.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Food ever knowledge pay. Like sometimes network expect establish week. Push Congress up our thus follow. Partner exist gas single national finish.",
+        "bio": "Give reach admit break over. As other house care.\nFactor family national understand matter cover high. Hard choice scene when interview some decade. Newspaper door step finish."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
