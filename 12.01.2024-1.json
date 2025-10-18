@@ -1,0 +1,25 @@
+{
+    "name": "Robert Miranda",
+    "age": 2,
+    "address": {
+        "street": "Michael Forks",
+        "city": "Kathleenside",
+        "state": "Maryland",
+        "zip": "00869"
+    },
+    "contact": {
+        "phone": "9184850370",
+        "servicePhone": "800057350"
+    },
+    "birthday": "2023-10-08",
+    "ip": "190.98.91.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone expert fight particular. Commercial once describe.\nDemocrat without that system. Prevent foreign land personal follow.\nMonth energy others buy worry. Wife know war continue.",
+        "bio": "Just beyond room benefit animal suddenly. Future church street end information but. Language approach manager goal represent."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
